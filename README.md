@@ -1,1 +1,1 @@
-# you-rent
+# YouRent
