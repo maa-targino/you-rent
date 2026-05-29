@@ -4,7 +4,35 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68ec8f90-4873-49b6-bb07-770ce282130d" name="Changes" comment="Renter setup" />
+    <list default="true" id="68ec8f90-4873-49b6-bb07-770ce282130d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HELP.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/targino/yourent/YourentApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/targino/yourent/adapter/out/entity/RenterEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/targino/yourent/adapter/out/repository/RenterDatabaseAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/service/CreateRenterService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/port/in/CreateRenterUseCase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/port/out/SaveRenterPort.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/targino/yourent/YourentApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/model/Owner.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/model/RentalAgreement.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/model/Renter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/model/Renter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/model/Vehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/service/CancelRentalService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/service/ChangeRentalService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/service/CloseRentaService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/service/ConsultRentalService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/targino/yourent/domain/core/service/CreateRentalService.java" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,9 +41,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="AnnotationType" />
         <option value="Record" />
         <option value="Class" />
-        <option value="AnnotationType" />
         <option value="Interface" />
       </list>
     </option>
@@ -66,6 +94,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "feature/YR-001-setup",
     "kotlin-language-version-configured": "true",
@@ -112,7 +141,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1780000025138</updated>
-      <workItem from="1780006447326" duration="8560000" />
+      <workItem from="1780006447326" duration="9721000" />
+      <workItem from="1780028153837" duration="300000" />
     </task>
     <task id="LOCAL-00001" summary="Renter setup">
       <option name="closed" value="true" />
